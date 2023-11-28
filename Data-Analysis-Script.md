@@ -1,4 +1,4 @@
-# Data Analysis Script
+# Analysis Script
 
 ## Introduction
 
